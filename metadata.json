@@ -1,0 +1,5 @@
+{
+  "name": "Pink Monster",
+  "description": "Mobile HTML5 canvas game featuring Pink Monster collecting coins, dodging obstacles, fighting enemies, and advancing levels.",
+  "requestFramePermissions": []
+}
